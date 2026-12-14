@@ -39,6 +39,7 @@ async function main() {
 
     try {
         if (pipedInput) {
+            // Lê a entrada canalizada de uma vez para não perder linhas entre perguntas.
             for await (const line of terminal) {
                 pipedInput.push(line);
             }
