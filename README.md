@@ -1,11 +1,27 @@
 # autoflow
 
-Este projeto é uma script de automação utilizando o framework da Microsoft Playwright utilizando Whatsapp Web. A script utiliza o envio de mensagens a partir de um fluxo pré-definido para contatos especificos em uma jornada. Utilizando dados pessoais e especificos simulando uma contratação on-line sem a utilização de interferência Humana. Este projeto foi utilizada a linguagem de programação JavaScript.
+Este projeto oferece uma prévia local de cenários de teste em JavaScript. Ele não abre o WhatsApp, não envia mensagens e não coleta CPFs, dados bancários ou outras informações pessoais. Nenhuma contratação ou operação financeira é realizada.
 
---
+Requer Node.js 18 ou superior. Para executar a prévia:
 
-Este proyecto es un script de automatización utilizando el framework de Microsoft Playwright utilizando WhatsApp Web. El script utiliza el envío de mensajes a partir de un flujo predefinido para contactos específicos en una jornada. Utilizando datos personales y específicos simulando una contratación en línea sin la utilización de interferencia humana. Este proyecto utilizó el lenguaje de programación JavaScript.
+```sh
+node cpfteste3.js
+```
 
--- 
+Para executar os testes:
 
-This project is an automation script using the Microsoft Playwright framework with WhatsApp Web. The script sends messages based on a predefined flow to specific contacts in a journey. It uses personal and specific data, simulating an online hiring process without human interference. This project was developed using the JavaScript programming language.
+```sh
+node --test cpfteste3.test.js
+```
+
+---
+
+Este proyecto ofrece una vista previa local de escenarios de prueba en JavaScript. No abre WhatsApp, no envía mensajes y no recopila números de identificación, datos bancarios ni otra información personal. No se realiza ninguna contratación ni operación financiera.
+
+Requiere Node.js 18 o superior. Ejecute `node cpfteste3.js` para ver la vista previa y `node --test cpfteste3.test.js` para ejecutar las pruebas.
+
+---
+
+This project provides a local preview of test scenarios in JavaScript. It does not open WhatsApp, send messages, or collect personal identification, bank details, or other personal information. No contract or financial operation is performed.
+
+Requires Node.js 18 or newer. Run `node cpfteste3.js` for the preview and `node --test cpfteste3.test.js` to run the tests.
